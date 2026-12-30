@@ -25,8 +25,8 @@ targets:
     workspace:
       host: https://dbc-c427160f-b226.cloud.databricks.com
     variables:
-      catalog: dev_catalog
-      schema: dev
+      catalog: banking
+      schema: ${schema}
   prod:
     mode: production
     workspace:
@@ -34,8 +34,8 @@ targets:
       # We explicitly deploy to /Workspace/Users/skrahima2003@gmail.com to make sure we only have a single copy.
       root_path: /Workspace/Users/skrahima2003@gmail.com/.bundle/${bundle.name}/${bundle.target}
     variables:
-      catalog: dev_catalog
-      schema: prod
+      catalog: banking
+      schema: ${schema}
     permissions:
       - user_name: skrahima2003@gmail.com
         level: CAN_MANAGE
